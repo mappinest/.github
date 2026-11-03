@@ -2,11 +2,11 @@
 
 Mappinest is developer-first map infrastructure for hosting and delivering geospatial data through standard APIs. It was developed as an alternative to map cloud providers such as Mapbox, MapTiler, and Esri. The goal is to provide predictable hosting costs and detailed usage analytics, and to give you more control over your data and infrastructure. Mappinest provides infrastructure optimized for vector and raster tile delivery, with built-in caching and support for the map clients you already use.
 
-You can upload `MBTiles`, `PMTiles`, or `GeoJSON`, create and edit datasets, secure access with API keys and domain restrictions, and use the same URLs with MapLibre GL JS, Mapbox GL JS, OpenLayers, Leaflet, desktop GIS tools, and server-side workflows. Available map styles use open standards and can also be self-hosted on your own infrastructure.
+You can upload `MBTiles`, `PMTiles`, `GeoTIFF`, or `GeoJSON`, create and edit datasets, secure access with API keys and domain restrictions, and use the same URLs with MapLibre GL JS, Mapbox GL JS, OpenLayers, Leaflet, desktop GIS tools, and server-side workflows. Available map styles use open standards and can also be self-hosted on your own infrastructure.
 
 ## What Mappinest Provides
 
-- **Tiles API** hosts your `MBTiles` and `PMTiles` tilesets and delivers vector or raster tiles through a CDN.
+- **Tiles API** hosts your `MBTiles`, `PMTiles`, and `GeoTIFF` tilesets and delivers vector or raster tiles through a CDN.
 - **Maps API** provides available map styles that map clients load through [StyleJSON](https://www.mappinest.com/docs/maps-api/stylejson).
 - **Dataset API** lets you upload `GeoJSON` or create editable datasets, edit features, and serve them as `GeoJSON`.
 - **API keys** with scopes and domain restrictions control who can use your maps and data.
