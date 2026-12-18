@@ -37,7 +37,7 @@ You can upload `MBTiles`, `PMTiles`, `GeoTIFF`, or `GeoJSON`, create and edit da
 
 **Maps API with MapLibre GL JS**
 
-Load a MapLibre GL JS map with an available map style using StyleJSON.
+Load a MapLibre GL JS map using StyleJSON. [Preview the map](https://www.mappinest.com/map-preview/streets#4/48/12) or [customize it in Studio](https://www.mappinest.com/studio/maps).
 
 ```js
 const apiKey = 'YOUR_MAPPINEST_KEY';
