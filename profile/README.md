@@ -71,7 +71,8 @@ map.on('load', () => {
 
 The examples below use MapLibre GL JS. The repo has the same examples for [Mapbox GL JS](https://github.com/mappinest/examples/tree/main/examples/mapbox-gl-js), [OpenLayers](https://github.com/mappinest/examples/tree/main/examples/openlayers), and [Leaflet](https://github.com/mappinest/examples/tree/main/examples/leaflet). Replace `YOUR_MAPPINEST_KEY` with your API key.
 
+- [Load a map style](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/stylejson-map-style)
+- [Change the map label language](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/map-label-language)
 - [Add an uploaded vector tileset](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/uploaded-vector-tileset)
 - [Add an uploaded raster tileset](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/uploaded-raster-tileset)
-- [Load a map style](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/stylejson-map-style)
 - [Add an editable GeoJSON dataset](https://github.com/mappinest/examples/tree/main/examples/maplibre-gl-js/dataset-geojson)
